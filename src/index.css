@@ -1,0 +1,19 @@
+/* Tailwind v4 is imported with a single line — no config file needed
+   for default behavior. Custom theme tokens, if you ever want them,
+   go in this same file using the @theme directive. */
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+/* Prevent iOS Safari from auto-zooming on input focus */
+input,
+select,
+textarea {
+  font-size: 16px;
+}
